@@ -29,12 +29,7 @@ Overall, this Chrome Extension demonstrates my ability to build advanced browser
 
 *OUTPUT*:
 
-
-
-
-
-
-
+<img width="555" height="748" alt="Image" src="https://github.com/user-attachments/assets/c84786b7-e8f6-48dd-9fbb-e481c6835b65" />
 
 
 # React + Vite
